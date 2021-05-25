@@ -1,9 +1,9 @@
- *Problem Defination   
+ #Problem Defination   
 
- ** Need statement
+ ## Need statement
 NH industry needs automatic moulding machine which can give different moulds and structures.
 
-*** 1.1 Questions and answers
+### 1.1 Questions and answers
                                  
                                Table 1: Questions and answers
 
@@ -27,7 +27,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 
 
 
- ***1.2 Identifying the client's Objectives
+ ###1.2 Identifying the client's Objectives
                              Table 2: Objectives
 |sl.no| Objectives
 
@@ -37,11 +37,11 @@ NH industry needs automatic moulding machine which can give different moulds and
 |4.|  The machine should run with battery
 |5.|  The machine should be eco friendly and it should be made up of any non toxic materials 
 
-*** Problem defination version 1.1
-**_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly._**
+### Problem defination version 1.1
+##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly._##
 
 
-***1.3 Identifying the clients constraints
+###1.3 Identifying the clients constraints
                              Table 3: Constraints
 |sl.no.| Constraints
 |1.|The weight of the machine should be below 5 Kg
@@ -51,16 +51,16 @@ NH industry needs automatic moulding machine which can give different moulds and
 |5.|The machine should take maximum of 5 minutes to prepare one mould
 |6.|The machine should be easy to handle
 
-*** Problem defination version 1.2
-**_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees._**
+### Problem defination version 1.2
+##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees._##
 
-***1.4Identifying the Functions
+###1.4Identifying the Functions
                          Table 4: Functions
 |sl.no| Functions
 |1.| To obtain the required shape i.e square
 |2.| The machine should alert the user when the input material is about to finish
 |3.| The machine should mould and demould
 
-***Problem defination version 1.3
-**_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees. The machine mould and demould ,it should alert the user when the input material is about to finish._**
+###Problem defination version 1.3
+##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees. The machine mould and demould ,it should alert the user when the input material is about to finish._##
 
