@@ -27,7 +27,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 
 
 
- ### 1.2 Identifying the client's Objectives
+ ### 1.2 Identifying the clients Objectives
                              Table 2: Objectives
 |sl.no| Objectives
 |----------------|--------------------------------------------|
