@@ -30,7 +30,7 @@ NH industry needs automatic moulding machine which can give different moulds and
  ### 1.2 Identifying the client's Objectives
                              Table 2: Objectives
 |sl.no| Objectives
-|-----|--------------------------------------------|--------------------------------------
+|-----|--------------------------------------------|
 
 |1.|  It should be Semi automatic
 |2.|  The product obtained should be square in shape
@@ -45,7 +45,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 ### 1.3 Identifying the clients constraints
                              Table 3: Constraints
 |sl.no.| Constraints
-|--------------|---------------------------|----------------
+|--------------|---------------------------|
 |1.|The weight of the machine should be below 5 Kg
 |2.|The dimensions of the machine should be 2 feet/2 feet/ 2feet
 |3.|The total cost of the project should be below 5000
