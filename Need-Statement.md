@@ -31,7 +31,6 @@ NH industry needs automatic moulding machine which can give different moulds and
                              Table 2: Objectives
 |sl.no| Objectives
 |----------------|--------------------------------------------|
-
 |1.|It should be Semi automatic
 |2.|The product obtained should be square in shape
 |3.|The machine should be fixed
