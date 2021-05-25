@@ -61,6 +61,6 @@ NH industry needs automatic moulding machine which can give different moulds and
 |2.| The machine should alert the user when the input material is about to finish
 |3.| The machine should mould and demould
 
-###Problem defination version 1.3
+### Problem defination version 1.3
 ##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees. The machine mould and demould ,it should alert the user when the input material is about to finish._##
 
