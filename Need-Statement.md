@@ -29,14 +29,14 @@ NH industry needs automatic moulding machine which can give different moulds and
 
  ### 1.2 Identifying the client's Objectives
                              Table 2: Objectives
-|sl.no| Objectives|
-|-----|--------------------------------------------|
+|sl.no| Objectives
+|----------------|--------------------------------------------|
 
-|1.|  It should be Semi automatic
-|2.|  The product obtained should be square in shape
-|3.|  The machine should be fixed
-|4.|  The machine should run with battery
-|5.|  The machine should be eco friendly and it should be made up of any non toxic materials 
+|1.|It should be Semi automatic
+|2.|The product obtained should be square in shape
+|3.|The machine should be fixed
+|4.|The machine should run with battery
+|5.|The machine should be eco friendly and it should be made up of any non toxic materials 
 
 ### Problem defination version 1.1
 ##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly._##
