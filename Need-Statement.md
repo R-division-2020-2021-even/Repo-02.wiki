@@ -9,7 +9,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 
 
 |sl.no |Questions |Answers |Objective or Function or Constraint
-|--------|--------------------------|------------------|----------------|--------------------|-------------|
+|--------|--------------------------|------------------|----------------
 |1.|What should be the weight of the machine| Below 5 Kg | Constrait
 |2.|What should be the dimensions of the machine| 2 feet/2 feet/2 feet | Constraint
 |3.|Whether the machine should be manual or automatic | It should be Semi automatic | Objective
