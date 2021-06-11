@@ -38,7 +38,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 |5.|The machine should be eco friendly and it should be made up of any non toxic materials 
 
 ### Problem defination version 1.1
-##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly._##
+Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly.
 
 
 ### 1.3 Identifying the clients constraints
@@ -53,7 +53,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 |6.|The machine should be easy to handle
 
 ### Problem defination version 1.2
-##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees._##
+Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees.
 
 ### 1.4 Identifying the Functions
                          Table 4: Functions
@@ -64,7 +64,7 @@ NH industry needs automatic moulding machine which can give different moulds and
 |3.| The machine should mould and demould
 
 ### Problem defination version 1.3
-##_Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees. The machine mould and demould ,it should alert the user when the input material is about to finish._##
+Design a semi automatic machine which should produce the product in square shape and the machine should be fixed to its position, it should run with a battery and it should be eco friendly .The weight of the machine should not exceed 5 kg with dimensions 2 feet/2feet/2feet ,it should work continuously for 2 hours and it should a maximum of 5 minutes to prepare one mould, the machine should be easy to handle and the cost of the project should not exceed 5000 rupees. The machine mould and demould ,it should alert the user when the input material is about to finish.
 
 > OBJECTIVES FROM CLIENT:
   1.Shape of machine. 
